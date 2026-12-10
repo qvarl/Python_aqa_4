@@ -22,7 +22,7 @@ class Hobby(str,Enum):
     MUSIC = "Music"
 
 class State(str,Enum):
-    UTTAR_PRADESH= "UTtar Pradesh"
+    UTTAR_PRADESH= "Uttar Pradesh"
     NCR = "NCR"
 
 class City(str,Enum):
@@ -40,7 +40,7 @@ class User:
     subjects: tuple[Subject, ...]
     hobbies: tuple[Hobby, ...]
     picture_path: Path
-    address: str
+    current_address: str
     state: State
     city: City
 
@@ -56,7 +56,7 @@ student = User(
     subjects=(Subject.MATHS, Subject.PHYSICS),
     hobbies=(Hobby.SPORTS, Hobby.READING),
     picture_path=RESOURCES_DIR / "avatar.png",
-    address="123 Main Street, Apt 4B",
+    current_address="123 Main Street, Apt 4B",
     state=State.UTTAR_PRADESH,
-    city=City.DELHI,
+    city=City.AGRA,
 )
